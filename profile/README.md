@@ -15,12 +15,12 @@
 
 ## Quiénes somos
 
-**iaS – Inteligencia Artificial Segura** es un proyecto en español sobre seguridad de la IA: formación, comunidad y eventos. Queremos informar, formar y conectar a las personas interesadas en el tema, con contenido en español e inglés.
+**iaS – Inteligencia Artificial Segura** es un proyecto en español sobre seguridad de la IA: formación, red y eventos. Queremos informar, formar y conectar a las personas interesadas en el tema, con contenido en español e inglés.
 
 ## Qué hacemos
 
 - 🎓 **Formación**: seminario con BlueDot Impact, charlas y materiales.
-- 🤝 **Comunidad**: un punto de encuentro para quienes quieren aprender y contribuir.
+- 🤝 **Red**: un punto de encuentro para quienes quieren aprender y contribuir.
 - 📅 **Eventos**: encuentros presenciales y en línea, publicados en [Luma](https://luma.com/iaS-SeguridadelaIA).
 
 ## Repositorios
