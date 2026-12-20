@@ -15,12 +15,12 @@
 
 ## Repositorios
 
-- [**AISAFETY-Spain**](https://github.com/iaS-Inteligencia-Artificial-Segura/AISAFETY-Spain): código de la web aisafety.es (Astro + React).
+- [**AISAFETY-Spain**](https://github.com/seguridad-de-la-ia/AISAFETY-Spain): código de la web aisafety.es (Astro + React).
 
 ## Empezar a desarrollar
 
 ```bash
-git clone https://github.com/iaS-Inteligencia-Artificial-Segura/AISAFETY-Spain.git
+git clone https://github.com/seguridad-de-la-ia/AISAFETY-Spain.git
 cd AISAFETY-Spain
 npm install
 npm run dev
