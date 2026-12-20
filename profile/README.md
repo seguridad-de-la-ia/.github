@@ -15,7 +15,7 @@
 
 ## Quiénes somos
 
-**iaS – Inteligencia Artificial Segura** es un proyecto en español sobre seguridad de la IA: formación, red y eventos. Queremos informar, formar y conectar a las personas interesadas en el tema, con contenido en español e inglés.
+**iaS – Seguridad de la IA** es un proyecto en español: formación, red y eventos. Queremos informar, formar y conectar a las personas interesadas en el tema, con contenido en español e inglés.
 
 ## Qué hacemos
 
